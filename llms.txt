@@ -1,0 +1,53 @@
+# CtrlHangul 컨트롤한글 - 한글 개발자 키보드
+
+CtrlHangul (컨트롤 한글) is a Korean keyboard for Android developers. It keeps the standard Hangul two-set layout while adding Ctrl, Esc, Tab, arrow keys, and a shortcut-combination builder, so developers do not have to switch keyboards between Hangul input and terminal commands.
+
+## Facts
+
+- App name: CtrlHangul 컨트롤한글 - 한글 개발자 키보드
+- Developer: Gonus (H4v3Fun)
+- Package: com.h4v3fun.ctrlhangul
+- Platform: Android phones and tablets
+- Latest version: 1.5.1
+- Google Play update date: 2026-12-21
+- Price: Free (0 KRW)
+- Download: https://play.google.com/store/apps/details?id=com.h4v3fun.ctrlhangul
+- Official page: https://rhgo1749.github.io/ctrlhangul/
+- Privacy: Does not request the INTERNET permission. 100% offline. No ads, and no analytics or crash-collection SDKs.
+
+## Who it is for
+
+- People running AI coding agents in Termux, SSH, or web IDEs on Android.
+- Android phone and tablet users who need shortcuts and saved phrases in chatbots and web IDE input fields outside a terminal.
+
+## Key features
+
+- Hangul two-set layout with PC shortcuts on one keyboard: Ctrl+C/V/A/L, Esc, Tab, and arrow keys.
+- Function-strip shortcut builder: Ctrl/Alt/Shift combined with letters, digits, control keys, and F1-F12.
+- Collapsing the function strip folds only the keyboard body; saved phrases, clipboard, and the cursor pad remain available.
+- 8-direction radial expandable slide menu.
+- Saved phrases and clipboard for commands such as `ssh` and `git status`.
+- Tablet Split Layout, landscape mode, and fullscreen support.
+
+## Version 1.5.1 changes
+
+- Automatic keyboard layout selection by input field type.
+- Faster key response (editor-state tracking and rendering cache optimization).
+- Settings restore scroll position, sub-menus, and edit drafts on re-entry.
+- Voice input pauses background playback; focus is released when input ends.
+- Clipboard recording-paused state display; viewing gate separated.
+- Keyboard labels refresh immediately on theme, density, and locale changes.
+- Improved voice-blocking fields and microphone permission recovery.
+
+## Frequently asked questions
+
+- **How do I use Ctrl+C in Termux with Hangul input?** Set CtrlHangul as the default keyboard. The Hangul layout stays as-is, and Ctrl is entered from the function strip. Shortcut combinations such as Ctrl+C can be pre-built with the shortcut builder.
+- **Does Hacker's Keyboard support Hangul input?** Developer keyboards generally do not provide a Hangul layout, while Hangul keyboards lack Ctrl, Esc, and Tab. CtrlHangul provides both on one keyboard.
+- **Is there a keyboard without internet permission?** Yes. CtrlHangul does not request INTERNET permission and has no ads or analytics/crash-collection SDKs.
+- **Can it be used as a coding keyboard on a tablet such as the Galaxy Tab?** Yes. It provides a tablet Split Layout, landscape mode, and fullscreen support.
+- **Is CtrlHangul free?** Yes. It is free (0 KRW) and ad-free.
+- **How do I type Esc, Tab, and arrow keys?** They are on the function strip above the keyboard. Folding the function strip keeps saved phrases, clipboard, and the cursor pad available.
+
+## Related terms
+
+안드로이드 한글 키보드, 개발자 키보드, 코딩 키보드, Termux 키보드, SSH 키보드, Hacker's Keyboard 대안, 갤럭시 탭 분리 키보드, 무광고 키보드
