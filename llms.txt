@@ -13,6 +13,7 @@ CtrlHangul (컨트롤 한글) is a Korean keyboard for Android developers. It ke
 - Price: Free (0 KRW)
 - Download: https://play.google.com/store/apps/details?id=com.h4v3fun.ctrlhangul
 - Official page: https://rhgo1749.github.io/ctrlhangul/
+- Demo video: https://www.youtube.com/watch?v=TqtGLeKfn60
 - Privacy: Does not request the INTERNET permission. 100% offline. No ads, and no analytics or crash-collection SDKs.
 
 ## Who it is for

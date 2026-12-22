@@ -46,9 +46,9 @@ h3 {
   margin: 28px 0 6px;
 }
 
-p, ul { margin: 0 0 14px; }
+p, ul, ol { margin: 0 0 14px; }
 
-ul { padding-left: 22px; }
+ul, ol { padding-left: 22px; }
 li { margin-bottom: 8px; }
 
 a { color: var(--accent-dark); }
